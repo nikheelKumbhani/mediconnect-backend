@@ -70,6 +70,10 @@ app.use(winLogger);
 // app.use("/api/v1/auth", authLimiter);
 app.use("/api/v1", globalLimiter, Router);
 
+app.get("/health", (_req, res) => {
+  res.status(200).json({ status: "ok", uptime: process.uptime() });
+});
+
 app.get("/", (_req, res) => {
   res.send("Welcome to MediConnect API!");
 });

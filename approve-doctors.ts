@@ -1,6 +1,4 @@
-import { PrismaClient } from "./prisma/generated/client/client";
-
-const prisma = new PrismaClient();
+import { prisma } from "./src/config/database";
 
 async function main() {
   const result = await prisma.doctor.updateMany({

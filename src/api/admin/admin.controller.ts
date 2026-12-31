@@ -214,7 +214,7 @@ export const updateAppointmentStatus = asyncHandler(async (req, res) => {
   try {
     if (!req.user?.userId) throw new AppError("Unauthorized", 401);
     const { id } = req.params;
-    if (!id) throw new AppError("Appointment id required", 400);
+    if (typeof id !== "string" || !id) throw new AppError("Appointment id required", 400);
     const { status } = req.body as { status: string };
     const ALLOWED = ["PENDING", "APPROVED", "COMPLETED", "CANCELLED", "REJECTED"];
     if (!status || !ALLOWED.includes(status)) {

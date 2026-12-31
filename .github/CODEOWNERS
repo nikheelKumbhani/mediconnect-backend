@@ -1,8 +1,8 @@
-# Default owner (replace @nikheelk with @org/team when you have a team)
-*                         @nikheelk
+# Default owner (replace @nikheelKumbhani with @org/team when you have a team)
+*                         @nikheelKumbhani
 
 # Sensitive paths — extra care / Tier 0
-/src/api/auth/            @nikheelk
-/src/middlewares/         @nikheelk
-/prisma/migrations/       @nikheelk
-/.github/workflows/       @nikheelk
+/src/api/auth/            @nikheelKumbhani
+/src/middlewares/         @nikheelKumbhani
+/prisma/migrations/       @nikheelKumbhani
+/.github/workflows/       @nikheelKumbhani

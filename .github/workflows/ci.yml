@@ -28,6 +28,9 @@ jobs:
 
       - name: Generate Prisma client
         run: bun run prisma:generate
+        env:
+          # prisma.config.ts validates DATABASE_URL exists; generate never connects to a DB
+          DATABASE_URL: "postgresql://ci:ci@localhost:5432/ci"
 
       - name: Type check
         run: bunx tsc --noEmit

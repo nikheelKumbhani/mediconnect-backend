@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "build": "tsc",
+    "test": "bun test",
     "start": "bun run --watch 'dist/**/*'  ./src/index.js",
     "dev": "bun run --watch src/index.ts",
     "seed": "bun run prisma/seed.ts",
